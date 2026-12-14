@@ -2,6 +2,8 @@
 
 A small loan EMI calculator built with React and Typescript (Vite). Enter a loan amount, annual interest rate and tenure, and it shows the monthly EMI, total Interest and total payment.
 
+**Live demo:** https://loan-emi-calculator-vercel.vercel.app/
+
 ## Run locally
 
 ```
