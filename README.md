@@ -4,25 +4,25 @@ A small loan EMI calculator built with React and Typescript (Vite). Enter a loan
 
 ## Run locally
 
-'''bash 
-npm install
+```
+npm install 
 npm run dev
-'''
+```
 
-Run the unit tests:
+## Run the unit tests:
 
-'''bash
+```
 npm test
-'''
+```
 
 ## Formula
 
 EMI uses the reducing-balance method with monthly compounding:
 
-'''
+```
 r = annualRate/ 12 / 100
 EMI = p * r * (1 + r)^n / ((1 + r)^n - 1)
-'''
+```
 
 - 'P'= loan amount, 'n' = tenure in months
 - Total payment = EMI * n
@@ -41,13 +41,12 @@ Errors appear under each field, and the result shows only when all three inputs 
 
 ## Project Structure
 
-'''
+```
 src/
   utils/calculateEmi.ts       EMI formula (pure function)
   utils/calculateEmi.test.ts  Unit tests (Vitest)
   EmiCalculator.tsx           Form and result UI
-
-'''
+```
 
 ## Assumptions
 
