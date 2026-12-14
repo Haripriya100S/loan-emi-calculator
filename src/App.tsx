@@ -1,10 +1,8 @@
-import './App.css'
+import EmiCalculator from './EmiCalculator'
 
 function App() {
 
-  return (
-      <h1>Hello</h1>
-  )
+  return <EmiCalculator />;
 }
 
 export default App
